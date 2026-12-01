@@ -1,0 +1,29 @@
+{
+  "build": "8171cf4772e4c8cf",
+  "files": {
+    "AstralNewTab.json": "6e82f27e211377e7",
+    "css/index.css": "da1465f43a3788cc",
+    "css/options.css": "21beaab076efd624",
+    "favicon.ico": "d2968030acd64584",
+    "html/options.html": "d193659acac0bee2",
+    "image/apple-touch-icon.png": "d71bec9c7b24f4ef",
+    "image/astral-16.png": "68594a6073c4a897",
+    "image/astral-192.png": "7edf17b34a86dd85",
+    "image/astral-256.png": "11ec6cf925cd74de",
+    "image/astral-32.png": "2c749675f6731fe9",
+    "image/astral-48.png": "698d62331c61beda",
+    "image/astral-512.png": "c4ff9bc563eeb6e2",
+    "image/change.svg": "eb9214e756d3bd92",
+    "image/config.svg": "a3832157f3dab674",
+    "image/default.svg": "c0f8932dc4f940b8",
+    "index.html": "689a6f2189a2e237",
+    "js/calendar.min.js": "d56265abded68c3e",
+    "js/compat.js": "b3eb9f50b1c420db",
+    "js/customize.js": "e1d173db7c1fc274",
+    "js/index.js": "48ee3e83a2d3af48",
+    "js/options.js": "340322a4666becac",
+    "js/storage.js": "e93941eac01b933a",
+    "js/wallpaper.js": "c5a05dd01dfb2b19",
+    "js/weather.js": "b87dcac105504c1a"
+  }
+}
